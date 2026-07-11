@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Luxe Dialer</string>
+    <string name="nav_dialer">Dialer</string>
+    <string name="nav_recents">Recents</string>
+    <string name="nav_contacts">Contacts</string>
+    <string name="nav_settings">Settings</string>
+</resources>
